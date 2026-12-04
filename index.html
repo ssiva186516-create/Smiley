@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AtelierPad — HTML5 Canvas Smiley &amp; Sketch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=DM+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="atelier-shell">
+    <aside class="sidebar" aria-label="Sketch controls">
+      <div class="brand">
+        <span class="kicker">EX.07 CANVAS</span>
+        <h1>AtelierPad</h1>
+        <p>Smiley Graphics &amp; Freehand Sketch</p>
+      </div>
+
+      <div class="panel-block">
+        <h2>Mode</h2>
+        <div class="mode-row">
+          <button id="mode-pen" class="pill-btn active" type="button">Pen</button>
+          <button id="mode-erase" class="pill-btn" type="button">Erase</button>
+        </div>
+      </div>
+
+      <div class="panel-block">
+        <h2>Ink Palette</h2>
+        <div class="palette">
+          <button class="dot active" data-ink="#c8553d" style="--ink:#c8553d" title="Terracotta" type="button"></button>
+          <button class="dot" data-ink="#2d6a4f" style="--ink:#2d6a4f" title="Forest Green" type="button"></button>
+          <button class="dot" data-ink="#1d4ed8" style="--ink:#1d4ed8" title="Ultramarine" type="button"></button>
+          <button class="dot" data-ink="#d97706" style="--ink:#d97706" title="Ochre" type="button"></button>
+          <button class="dot" data-ink="#9333ea" style="--ink:#9333ea" title="Plum" type="button"></button>
+          <button class="dot" data-ink="#1f2937" style="--ink:#1f2937" title="Charcoal" type="button"></button>
+        </div>
+      </div>
+
+      <div class="panel-block">
+        <h2>Stroke Width</h2>
+        <div class="size-row">
+          <button class="size-btn" data-size="3" type="button">Fine</button>
+          <button class="size-btn active" data-size="6" type="button">Medium</button>
+          <button class="size-btn" data-size="12" type="button">Bold</button>
+        </div>
+      </div>
+
+      <div class="panel-block actions">
+        <button id="draw-smiley" class="cta-btn" type="button">Draw Smiley</button>
+        <button id="clear-pad" class="ghost-btn" type="button">Clear Sheet</button>
+        <button id="download-pad" class="ghost-btn" type="button">Download PNG</button>
+      </div>
+    </aside>
+
+    <main class="board-wrap">
+      <div class="board-frame">
+        <canvas id="artboard" width="720" height="480"></canvas>
+      </div>
+      <div class="board-caption">
+        <span>HTML5 Canvas <code>arc()</code> Smiley + Interactive Sketching</span>
+        <span id="ink-indicator">Pen &bull; 6px</span>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
