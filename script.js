@@ -83,7 +83,7 @@ function getPos(e) {
 }
 
 function updateIndicator() {
-  indicator.textContent = `${mode === "erase" ? "Eraser" : "Pen"} • ${strokeWidth}px`;
+  indicator.textContent = `${mode === "erase" ? "Eraser" : "Pen"} â€¢ ${strokeWidth}px`;
 }
 
 artboard.addEventListener("pointerdown", (e) => {
